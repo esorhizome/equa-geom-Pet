@@ -12,7 +12,7 @@ It asks for nothing. It only answers when you touch it.
 
 ## Start it
 
-Double-click **geom-Pet.cmd**.
+Double-click **Start geom-Pet.cmd**.
 
 ---
 
@@ -92,7 +92,7 @@ This builds every shape and the window without showing anything, and prints what
 
 1. Press **Win + R**.
 2. Type `shell:startup` and press Enter.
-3. Put a shortcut to **geom-Pet.cmd** in that folder.
+3. Put a shortcut to **Start geom-Pet.cmd** in that folder.
 
 ---
 

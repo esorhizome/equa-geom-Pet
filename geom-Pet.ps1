@@ -10,7 +10,7 @@
   Hover .......... shows your anchor (the one thing you're doing)
   Right-click .... anchor · breathe · shape · size (a slider) · sound · rest · close
 
-  Run:  geom-Pet.cmd   (or: powershell -STA -File geom-Pet.ps1)
+  Run:  Start geom-Pet.cmd   (or: powershell -STA -File geom-Pet.ps1)
   Test: powershell -STA -File geom-Pet.ps1 -Check
 #>
 param([switch]$Check)
