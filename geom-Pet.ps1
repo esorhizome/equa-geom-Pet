@@ -779,6 +779,12 @@ function Show-AnchorBox {
         if ($e.Key -eq 'Return')     { $owner.Tag = 'save'; $owner.Close() }
         elseif ($e.Key -eq 'Escape') { $owner.Close() }
     })
+    $box.Add_Loaded({                                # keep the whole box on screen, whatever the pet's size
+        param($sender, $e)
+        $wa = [System.Windows.SystemParameters]::WorkArea
+        $sender.Left = [Math]::Max($wa.Left, [Math]::Min($sender.Left, $wa.Right  - $sender.ActualWidth))
+        $sender.Top  = [Math]::Max($wa.Top,  [Math]::Min($sender.Top,  $wa.Bottom - $sender.ActualHeight))
+    })
     $box.Add_ContentRendered({
         param($sender, $e)
         $sender.Activate() | Out-Null

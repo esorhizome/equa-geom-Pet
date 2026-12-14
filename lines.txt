@@ -5,12 +5,14 @@
 # {thread} and {euler} are two special lines the pet writes itself.
 #
 # 364 lines in all: 104 kind ones, 52 hearts, 104 from maths, 104 from physics.
+# Tone: momentum and getting going. No sad or lonely lines, and nothing that tells you you're stuck.
+# Kind lines are a hug for no reason: "Hey friend, happy you're here. Here is good." Never comfort for a bad moment.
 
 # ---- kind lines, part one (42) ----
 Just the next small step.
-Too much at once? | Pick the smallest piece.
+Hey, friend. | I’m happy you’re here.
 Write down where you are. | Then breathe.
-You don’t have to hold it all. | Let a list hold it.
+Hello, you. | Here’s a little squeeze, | just ’cause.
 Take your time.
 Maybe close one tab. Just one.
 Drop your shoulders. | Unclench your jaw.
@@ -18,13 +20,13 @@ Look at something far away for a moment.
 A sip of water might help.
 {thread}
 {euler}
-The shape keeps turning, | even on foggy days.
+The shape keeps turning. | It likes turning | with you here.
 Recalibrate for a moment, | then maintain momentum.
 Do it for you.
 You know what? | I believe in you.
 You know what? | You’ve got this.
 Just breathe.
-It’s safe to take time | to figure it out.
+Here is good. | Hugging you now.
 Hey, that was cute, | thank you.
 Today is a good day. | You make it better.
 I’m grateful | that you’re here.
@@ -36,7 +38,7 @@ Keep moving forward.
 I think you’re capable | of getting this done.
 [26] Tidy approach, | tidy results.
 Take one calm step, | then take another.
-No matter what... | Do the work anyway.
+A hug for no reason. | Those are the best kind.
 BEAST MODE | with love.
 Keep going.
 [26] Patience is key.
@@ -111,7 +113,7 @@ In English, four is the only number | spelled with as many letters | as it count
 A circle’s edge divided by its width | always gives pi. | Big circle, small circle, same answer.
 Draw every diagonal in a pentagon. | There are five, | and they make a star.
 One grain of rice on the first square, | doubling across a chessboard, | would bury a small country.
-Two is the only even prime. | The loneliest one in the club.
+Two is the only even prime. | It starts the list | that never ends.
 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8x9 | makes exactly 100.
 Mathematicians call a proof elegant | when it is short and surprising. | Beauty is a real test.
 The infinity symbol | is a sideways 8. | John Wallis drew it in 1655.
@@ -310,7 +312,7 @@ A helium balloon rises | because the air around it sinks. | It is pushed up, not
 Friction is why you can walk. | Ice takes it away | and your plan stops working.
 A pendulum’s swing time | depends on its length, | not on its weight.
 Sound travels faster through water. | Whales talk across oceans.
-The Moon drifts away | about four centimetres a year. | Slowly saying goodbye.
+The Moon drifts outward | about four centimetres a year. | Small steps, adding up.
 Reverb spreads a sound’s energy over time. | Same energy, longer tail, | gentler peak.
 Metal feels colder than wood | at the same temperature. | It pulls heat from you faster.
 A photon has no mass | and still pushes. | Sunlight can sail a spacecraft.

@@ -178,6 +178,15 @@ These did not need a source. The old wording went further than the fact, or was 
 
 ---
 
+## Lines changed for tone
+
+*geom-Pet is for momentum. These lines were true but carried a sad feeling, so their endings changed. The facts stay the same.*
+
+- **Two:** "The loneliest one in the club" became "It starts the list that never ends". *There is no biggest prime (see Euclid's line).*
+- **The Moon:** "Away" became "outward", and "Slowly saying goodbye" became "Small steps, adding up".
+
+---
+
 ## Lines not yet given their own source
 
 The other maths and physics lines are standard textbook facts. They were checked by reading, not each one linked to a source.
